@@ -2,6 +2,10 @@
 
 This directory contains the main S-158 specification developed by the S-100 Validation Checks sub-group.
 
+## December 2026
+
+- Redline of endorsement draft (file suffixed 20261130)
+
 ## October 2026
 
 - Updated draft of Edition 2  - file suffixed 20261016
