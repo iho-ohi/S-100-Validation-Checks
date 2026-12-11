@@ -4,6 +4,7 @@ This directory contains the main S-158 specification developed by the S-100 Vali
 
 ## December 2026
 
+- New draft as of 11 Dec. 2026; previous redline moved to archive sub-folder
 - Redline of endorsement draft (file suffixed 20261130)
 
 ## October 2026
