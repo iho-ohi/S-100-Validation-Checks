@@ -1,6 +1,15 @@
 # S-100-Validation-Checks
 S-100 Github repository for Validation Check development.
 
+## December 2026
+
+- 2026-12-11: Latest draft of S-158 uploaded; older drafts moved to archive sub-directory
+- 2026-12-10: Slides for Validation sub-group dec. 10 VTC
+- 2026-12-09: Draft of S-158:98 uploaded; older drafts moved to archive sub-directory
+- 2026-12-07: Draft of S-158:100 uploaded; older drafts moved to archive sub-directory
+
+## Previous updates
+
 2024-09-27 update: The list of S-100 generic validation checks has been removed from this README as agreed during the subgroup VTC on 12 September 2024.
 The current list of "S-100" checks is available in the S-158-100 sub-folder of the Documents folder.
 
