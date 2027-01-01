@@ -3,7 +3,8 @@ S-100 Github repository for Validation Check development.
 
 ## December 2026
 
-- 2026-12-30: Updated drafts of S-158, S-158:100, and S-158; requirements document for Validation Checks Register
+- 2026-12-30: Updated drafts of S-158, S-158:100, and S-158, redlines and fair copies (PDFs) of Word files; requirements document for Validation Checks Register (in Documents/Requirements folder)
+- 2026-12-14: Collection "D" - list of prototype product-specific checks as a spreadsheet (in Documents/CollectionD folder)
 - 2026-12-11: Latest draft of S-158 uploaded; older drafts moved to archive sub-directory
 - 2026-12-10: Slides for Validation sub-group dec. 10 VTC
 - 2026-12-09: Draft of S-158:98 uploaded; older drafts moved to archive sub-directory
